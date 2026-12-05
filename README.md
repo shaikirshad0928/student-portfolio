@@ -7,4 +7,5 @@
 ```bash 
 python calculator.py
 ```
-## Contact Add only the contact details you are comfortable sharing publicly. 
+## Contact 
+Add only the contact details you are comfortable sharing publicly. 
